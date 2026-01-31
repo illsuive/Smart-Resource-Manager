@@ -1,0 +1,13 @@
+.profile-cover {
+  height: 160px;
+  background: linear-gradient(135deg, var(--primary-color), #6610f2);
+  border-radius: var(--card-border-radius) var(--card-border-radius) 0 0;
+}
+
+.profile-avatar-lg {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 5px solid #ffffff;
+  object-fit: cover;
+}
